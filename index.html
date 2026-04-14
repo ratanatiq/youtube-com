@@ -1,0 +1,138 @@
+<style>body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: green;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.menu a:hover {
+  color: green;
+}
+
+/* Dropdown */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: white;
+  list-style: none;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.dropdown li {
+  padding: 5px 10px;
+}
+
+.dropdown-parent:hover .dropdown {
+  display: block;
+}
+
+/* CTA Button */
+.cta {
+  background: green;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cta:hover {
+  background: darkgreen;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .cta {
+    display: none;
+  }
+}</style>
+<button> Hello </button>  
+<p> paragraph of text </p> 
+<p> paragraph of text </p> 
+<p> paragraph  Lorem              ipsum dolor sit amet consectetur,                       adipisicing elit. Sit at voluptates soluta cumque distinctio asperiores harum magni eveniet, perspiciatis illo voluptatibus, rem esse non. Velit blanditiis ex quos laborum, obcaecati minus vitae nesciunt totam doloribus quam accusamus fugit, repellat esse aliquid voluptas repudiandae ea molestiae quod inventore, neque quae placeat!   of     text</p> 
+<p> 
+paragraph of text 
+</p> 
+<nav class="navbar">
+  <div class="logo">Anzmsoft</div>
+
+  <ul class="menu" id="menu">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+
+    <li class="dropdown-parent">
+      <a href="#">Courses</a>
+      <ul class="dropdown">
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Networking</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <button class="cta">Enroll Now</button>
+
+  <!-- Hamburger -->
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</nav>
